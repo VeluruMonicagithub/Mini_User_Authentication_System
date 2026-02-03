@@ -1,0 +1,27 @@
+{
+  "name": "mini_user_authentication_system",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/VeluruMonicagithub/Mini_User_Authentication_System.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/VeluruMonicagithub/Mini_User_Authentication_System/issues"
+  },
+  "homepage": "https://github.com/VeluruMonicagithub/Mini_User_Authentication_System#readme",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.94.0",
+    "bcrypt": "^6.0.0",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1"
+  }
+}
